@@ -15,5 +15,5 @@
     * [Daniel]()
     * [Peter]()
     * [Berk]()
-    * [Alex]()
-    * [Tanya]()
+    * [Alex](https://github.com/cyphyhouse/newLib/wiki/Alexander---Spring-2018)
+    * [Tanya](https://github.com/cyphyhouse/f1tenth_code/wiki/Tanya's-Notes)
