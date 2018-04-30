@@ -14,10 +14,15 @@
     * _Set up StarL application code_
         1. Pull code from newLib (quadcopter branch)
         2. Edit `newLib/src/main/java/testmain/TestMain.java` as follows:
+            1. Set number of robots participating to [2?]
+            2. Create a new `BotInfoSelector` object
+            3. Set `apptoRun` to []
+            4. Change `selectedRobot` to [1]
         3. Edit `newLib/src/main/java/testmain/BotInfoSelector.java` as follows:
+            1. [Set IP]
         4. Run `mvn clean install`
         5. Push changes to repo
-        6. Repeat step 2 but with the following edits:
+        6. Repeat step 2 but ensure that `selectedRobot` is now 0.
         7. Run `mvn clean install`
     * _Run StarL code and UI application_
         1. Launch RosBridge server: `roslaunch rosbridge server rosbridge websocket.launch`
