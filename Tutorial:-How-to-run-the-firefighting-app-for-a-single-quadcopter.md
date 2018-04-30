@@ -3,12 +3,11 @@
 2. On local machine: 
 
 ### Hardware setup:
-* Vicon:
-1. 
+* Vicon [instructions here](https://github.com/cyphyhouse/newLib/wiki/Vicon)
 * Quadcopter:
-1. Plug in battery pack (see here for placement)
-2. Power on
-3. SSH from local machine (add link to instructions)
+    1. Plug in battery pack (see here for placement)
+    2. Power on
+    3. SSH from local machine (add link to instructions)
 
 ### Software instructions:
 * Local machine:
