@@ -22,8 +22,8 @@
             1. Set IP for drone in the `green` robot section.
         4. Run `mvn clean install`
         5. Push changes to repo
-        6. Repeat step 2 but ensure that `selectedRobot` is now 0.
-        7. Repeat step 3 but now set IP for UI machine in the `red` robot section.
+        6. Repeat step b but ensure that `selectedRobot` is now 0.
+        7. Repeat step c but now set IP for UI machine in the `red` robot section.
         7. Run `mvn clean install`
     * _Run StarL code and UI application_
         1. Launch RosBridge server: `roslaunch rosbridge_server rosbridge_websocket.launch`
