@@ -14,10 +14,10 @@
     * _Set up StarL application code_
         1. Pull code from newLib (quadcopter branch)
         2. Edit `newLib/src/main/java/testmain/TestMain.java` as follows:
-            1. Set number of robots participating (`numRobots`) to [2]
+            1. Set number of robots participating (`numRobots`) to 2.
             2. Create a new `BotInfoSelector` object
             3. Set `apptoRun` to `FollowApp`
-            4. Change `selectedRobot` to [1]
+            4. Change `selectedRobot` to 1.
         3. Edit `newLib/src/main/java/testmain/BotInfoSelector.java` as follows:
             1. Set IP for drone in the `green` robot section.
         4. Run `mvn clean install`
