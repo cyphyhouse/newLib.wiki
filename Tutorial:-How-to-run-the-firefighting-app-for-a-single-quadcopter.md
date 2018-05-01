@@ -1,13 +1,21 @@
 ### Prerequisites: 
 1. On quadcopter:
+    1. GeographicLib library
+    2. [Position control code](https://github.com/cyphyhouse/Decawave/tree/master/ROS/cyphyhouse/quadcopter)
+    3. ROS VRPN client
+    4. ROS bridge server
+    5. MAVROS
+
 2. On local machine: 
 
 ### Hardware setup:
 * Vicon [instructions here](https://github.com/cyphyhouse/newLib/wiki/Vicon)
 * Quadcopter:
-    1. Plug in battery pack (see here for placement)
+    1. Plug in battery pack
+        Placement should be made such that the frame can balance on the center of gravity
+        Refer to [frame manual](http://www.team-blacksheep.com/tbs-discovery-manual.pdf) page 24 for more info.
     2. Power on
-    3. SSH from local machine (add link to instructions)
+    3. SSH from local machine using Raspberry Pi IP of quadcopter (use IP lookup software)
 
 ### Software instructions:
 * Local machine:
@@ -32,4 +40,13 @@
         4. In newLib/UI_files, run `vrpn_wrapper.py`, then run `gui_simply.py`
         5. In newlib, start StarL app with `./run.sh`
 * Quadcopter (via SSH):
-    1. 
+    1. Copy pulled code from Decawave repo to catkin workspace and shell script to home directory
+        * `cp -r Decawave/ROS/cyphyhouse/quadcopter ~/catkin_ws/src`
+        * `cp Decawave/ROS/cyphyhouse/quadcopter/dronesetup.bash ~`
+    2. Make the code into the ROS node, work out any library dependencies
+        * `cd ~/catkin_ws`
+        * `source devel/setup.bash`
+        * `catkin_make`
+    3. Change to home directory and edit `dronesetup.bash` line 7 to IP of VICON computer (usually 192.168.1.2)
+        * should look like `roslaunch vrpn_client_ros sample.launch server:=192.168.1.2 &` if using that IP
+    4. Run `dronesetup.bash`
