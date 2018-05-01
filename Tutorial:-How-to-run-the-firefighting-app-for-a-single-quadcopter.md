@@ -11,8 +11,8 @@
 ### Hardware setup:
 * Vicon [instructions here](https://github.com/cyphyhouse/newLib/wiki/Vicon)
 * Quadcopter:
-    1. Plug in battery pack
-        Placement should be made such that the frame can balance on the center of gravity
+    1. Plug in battery pack.
+        Placement should be made such that the frame can balance on the center of gravity.
         Refer to [frame manual](http://www.team-blacksheep.com/tbs-discovery-manual.pdf) page 24 for more info.
     2. Power on
     3. SSH from local machine using Raspberry Pi IP of quadcopter (use IP lookup software)
