@@ -1,4 +1,4 @@
-Before using the Vicon to track a robot, you'll need to install the vrpn_client_ros package. This can be done by running the command `sudo apt-get install ros-<distribution>-vrpn-client-ros`.
+Before using the Vicon to track a robot, you'll need to install the vrpn_client_ros package on every machine that needs to access the robot's position. This can be done by running the command `sudo apt-get install ros-<distribution>-vrpn-client-ros`.
 You'll also need to get the IP address of the computer connected to the Vicon box (it is normally 192.168.1.2, but it might change).
 
 # Setting up the Vicon System
