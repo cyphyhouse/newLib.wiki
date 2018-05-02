@@ -35,7 +35,7 @@
         7. Run `mvn clean install`
     * _Run StarL code and UI application_
         1. Launch RosBridge server: `roslaunch rosbridge_server rosbridge_websocket.launch`
-        2. Launch VRPN client to receive VICON data: `roslaunch vrpn_client_ros sample.launch server:=IP` (Set `IP` to that of VICON computer. Note: IP is typically 192.168.1.2)
+        2. Launch VRPN client to receive VICON data: `roslaunch vrpn_client_ros sample.launch server:=IP` (Set `IP` to that of VICON computer. Note: `IP` is typically 192.168.1.2)
         3. Clear the following files (in `/newLib`): `tasks.txt` and `erase.txt`
         4. In newLib/UI_files, run `vrpn_wrapper.py`, then run `gui_simply.py`
         5. In newlib, start StarL app with `./run.sh`
