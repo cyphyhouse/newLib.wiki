@@ -8,7 +8,7 @@ for kinetic:
 
 `sudo apt-get install ros-kinetic-vrpn-client-ros`
 
-You'll also need to get the IP address of the computer connected to the Vicon box (it is normally 192.168.1.2, but it might change).
+You'll also need to get the IP address of the computer connected to the Vicon box (it is normally 192.168.1.2, but it might change). This could be done by opening a command prompt and typing in `ipconfig` and examining the ip addresses of the connected machines.
 
 # Setting up the Vicon System
 * Login into the Host Computer directly connected to the Vicon box
