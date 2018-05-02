@@ -7,8 +7,8 @@
     5. MAVROS
 
 2. On local machine: 
-    1. Ground control software (?)
-    2. ROS
+    1. Ground control software (only necessary if developing for the drone)
+    2. ROS (follow [this](http://wiki.ros.org/kinetic/Installation/Ubuntu) to install ROS if not previously installed)
 
 ### Hardware setup:
 * Vicon [instructions here](https://github.com/cyphyhouse/newLib/wiki/Vicon)
