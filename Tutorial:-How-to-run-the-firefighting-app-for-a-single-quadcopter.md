@@ -2,7 +2,7 @@
 1. On quadcopter:
     1. GeographicLib library
     2. [Position control code](https://github.com/cyphyhouse/Decawave/tree/master/ROS/cyphyhouse/quadcopter)
-    3. ROS VRPN client
+    3. [ROS VRPN client](http://wiki.ros.org/vrpn_client_ros)
     4. ROS bridge server
     5. MAVROS
 
