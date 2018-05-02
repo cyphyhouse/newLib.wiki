@@ -4,6 +4,10 @@ For example, for indigo, you would:
 
 `sudo apt-get install ros-indigo-vrpn-client-ros`
 
+for kinetic:
+
+`sudo apt-get install ros-kinetic-vrpn-client-ros`
+
 You'll also need to get the IP address of the computer connected to the Vicon box (it is normally 192.168.1.2, but it might change).
 
 # Setting up the Vicon System
