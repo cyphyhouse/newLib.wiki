@@ -34,11 +34,12 @@
         7. Repeat step 3 but now set IP for UI machine in the `red` robot section.
         7. Run `mvn clean install`
     * _Run StarL code and UI application_
-        1. Launch RosBridge server: `roslaunch rosbridge_server rosbridge_websocket.launch`
-        2. Launch VRPN client to receive VICON data: `roslaunch vrpn_client_ros sample.launch server:=IP` (Set `IP` to that of VICON computer. Note: `IP` is typically 192.168.1.2)
-        3. Clear the following files (in `/newLib`): `tasks.txt` and `erase.txt`
-        4. In newLib/UI_files, run `vrpn_wrapper.py`, then run `gui_simply.py`
-        5. In newlib, start StarL app with `./run.sh`
+        1. Make sure computer is connected to the same WiFi network as the VICON computer.
+        2. Launch RosBridge server: `roslaunch rosbridge_server rosbridge_websocket.launch`
+        3. Launch VRPN client to receive VICON data: `roslaunch vrpn_client_ros sample.launch server:=IP` (Set `IP` to that of VICON computer. Note: `IP` is typically 192.168.1.2)
+        4. Clear the following files (in `/newLib`): `tasks.txt` and `erase.txt`
+        5. In newLib/UI_files, run `vrpn_wrapper.py`, then run `gui_simply.py`
+        6. In newlib, start StarL app with `./run.sh`
 * Quadcopter (via SSH):
     1. Copy pulled code from Decawave repo to catkin workspace and shell script to home directory
         * `cp -r Decawave/ROS/cyphyhouse/quadcopter ~/catkin_ws/src`
