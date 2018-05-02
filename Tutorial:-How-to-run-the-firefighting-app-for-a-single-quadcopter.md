@@ -7,6 +7,8 @@
     5. MAVROS
 
 2. On local machine: 
+    1. Ground control software (?)
+    2. ROS
 
 ### Hardware setup:
 * Vicon [instructions here](https://github.com/cyphyhouse/newLib/wiki/Vicon)
