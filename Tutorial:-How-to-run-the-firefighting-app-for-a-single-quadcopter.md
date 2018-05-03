@@ -2,8 +2,8 @@
 1. On quadcopter:
     1. [GeographicLib](https://geographiclib.sourceforge.io) (included in NAVIO image)
     2. [Position control code](https://github.com/cyphyhouse/Decawave/tree/master/ROS/cyphyhouse/quadcopter)
-    3. [ROS VRPN client](http://wiki.ros.org/vrpn_client_ros)
-    4. [rosbridge server](http://wiki.ros.org/rosbridge_server) (apt-get install ros-kinetic-rosbridge-server)
+    3. [ROS VRPN client](http://wiki.ros.org/vrpn_client_ros) (`apt-get install ros-kinetic-vrpn-client-ros`)
+    4. [rosbridge server](http://wiki.ros.org/rosbridge_server) (`apt-get install ros-kinetic-rosbridge-server`)
     5. [MAVROS](http://wiki.ros.org/mavros) (included in NAVIO image)
 
 2. On local machine: 
