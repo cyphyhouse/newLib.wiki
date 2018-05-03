@@ -6,9 +6,11 @@ _Assuming you are working with an assembled car (more or less following the step
     * Install ROS (Kinetic or Indigo)
     * Your favorite IDE (or not) for Python or C++
 * **Implement a new "task" application:**
-    * What components will you need (e.g. LIDAR, IMU, motors)?
+    * What components will you need (e.g. LIDAR, IMU, motors)? Understand existing message types for interfacing with these. Consider writing a launch file to initiate all the necessary scripts/processes for running each of these components.
+    * Is there an existing ROS package for achieving what you want to do (e.g. SLAM)?
 * **Build a "driver"** (an application that interfaces with the hardware component and likely processes its output data if it is a sensor):
     * What libraries do you need (e.g. OpenCV)?
+    * If there is custom firmware involved (e.g. the Arduino code for Teensyduino), make sure that you're bridging the two sides (e.g. setting consistent baud rates or using the same libraries to enable passing ROS message types or creating ROS nodes). 
 * **Add/swap out a part:**
     * Physical mount: we now have a couple sensor mount design options to take inspiration from (and many loose parts that can be reused/repurposed). If it's more than a minor change, consider re-designing the sensor mount altogether. 
     * Configure the component: follow the manufacturer's instructions for configuration. If the new part has its own microprocessor (e.g. the IMU or Teensyduino), you will likely need additional software like Arduino IDE to write/edit/load the firmware. (Other components like the LIDAR or Picostation still required some initial configuration to set up IP addresses or choose mode of operation.)
