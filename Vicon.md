@@ -21,7 +21,7 @@ NOTE: the name you give this object will be relevant later, when setting up a vr
 * You'll also need to get the IP address of the computer connected to the Vicon box (it is normally 192.168.1.2, but it might change). This could be done by opening a command prompt on the computer connected to the Vicon box and typing in `ipconfig` and examining the ip addresses of the connected machines.
 
 # Accessing the Vicon data from another computer
-* Verify that the Tracker 3.6 application is still running on the Host Computer
+* Verify that the Tracker 3.6 application is running on the Host Computer
 * Launch the vrpn_client_node using the command
 `roslaunch vrpn_client_ros sample.launch server:=<Host Computer IP>`
 * The node will now publish a topic called `<tracker name>/pose`, where `<tracker name>` is the name chosen when creating the object.
