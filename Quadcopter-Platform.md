@@ -30,13 +30,13 @@ This is a basic list of steps to run through when creating a quadcopter. It is r
 12. Place battery such that the frame balances roughly around the center of gravity, which should be close to the center of thrust (see [frame manual](http://www.team-blacksheep.com/tbs-discovery-manual.pdf) page 24 for more details).
 
 # DRONE PARAMETERS
-Set these through a GCS (ground control station). A good Linux one is [QGroundControl](http://qgroundcontrol.com/) and a good Windows one is [Mission Planner](http://ardupilot.org/planner/docs/common-install-mission-planner.html).
-Make sure to calibrate the compass and accelerometer first (GCS should warn you anyway).
-Make sure to adjust the polarities on the motors so that they spin the proper way. Changing the spin direction is as easy as switching two of the three wires connected to the motors.
+* Set these through a GCS (ground control station). A good Linux one is [QGroundControl](http://qgroundcontrol.com/) and a good Windows one is [Mission Planner](http://ardupilot.org/planner/docs/common-install-mission-planner.html).
+* Make sure to calibrate the compass and accelerometer first (GCS should warn you anyway).
+* Make sure to adjust the polarities on the motors so that they spin the proper way. Changing the spin direction is as easy as switching two of the three wires connected to the motors.
 
 ## Advanced parameters to set:
-EK2_GPS_CHECK = 29 - not sure if this matters
-ARMING_CHECK = 6
-SYSID_MYGCS = 1 - needed to set mavros as GCS
-GPS_TYPE = 7 - enable HIL_GPS
-GPS_TYPE2 = 14 - MAV GPS
+* EK2_GPS_CHECK = 29 - not sure if this matters
+* ARMING_CHECK = 6
+* SYSID_MYGCS = 1 - needed to set mavros as GCS
+* GPS_TYPE = 7 - enable HIL_GPS
+* GPS_TYPE2 = 14 - MAV GPS
