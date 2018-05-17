@@ -4,7 +4,7 @@ ICRA :
                 Decawave. 
                 modularity between large coding terms.  
                 "launch" infrastructure formalization (sort of), change setting without changing code.  
-* Look up robotarium survey paper 2017, flesh out the paper in next few meetings. 
+* Look up Robotarium survey paper 2017, flesh out the paper in next few meetings. 
 
 CAR : 
 * NEW:  Added IMU and acceleration info with VICON positioning. 
