@@ -20,6 +20,7 @@
     3. SSH from local machine using Raspberry Pi IP of quadcopter (use IP lookup software)
 
 ### Software instructions:
+NOTE: (IF SENDING MANUAL REACHED MESSAGE, MESSAGE NEEDS TO BE "TRUE" (IN ALL CAPS))
 * Local machine:
     * _Set up StarL application code_
         1. Pull code from newLib (quadcopter branch)
