@@ -38,5 +38,5 @@ This is a basic list of steps to run through when creating a quadcopter. It is r
 * EK2_GPS_CHECK = 29 - not sure if this matters
 * ARMING_CHECK = 6
 * SYSID_MYGCS = 1 - needed to set mavros as GCS
-* GPS_TYPE = 7 - enable HIL_GPS
+* GPS_TYPE = 14 - enable HIL_GPS
 * GPS_TYPE2 = 14 - MAV GPS
